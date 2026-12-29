@@ -42,6 +42,11 @@
     <td align="center"><img src="docs/screenshots/12-espaces.png" width="230" alt="Espaces"><br><sub><b>Espaces</b> : membres, rôles, présence</sub></td>
     <td align="center"><img src="docs/screenshots/13-accueil-sombre.png" width="230" alt="Mode sombre"><br><sub><b>Mode sombre</b> : suit le téléphone ou votre choix</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/15-alerte-limite.png" width="230" alt="Alerte de limite"><br><sub><b>Limites</b> : alerte avant d'enregistrer</sub></td>
+    <td align="center"><img src="docs/screenshots/16-drapeaux.png" width="230" alt="Drapeaux"><br><sub><b>Drapeaux</b> : dépassements et repères</sub></td>
+    <td align="center"><img src="docs/screenshots/17-photo-espace.png" width="230" alt="Photo d'espace"><br><sub><b>Photo d'espace</b> : choisie par le propriétaire</sub></td>
+  </tr>
 </table>
 
 ## Fonctionnalités
@@ -58,6 +63,12 @@
 - Objectifs d'épargne alimentés par des revenus ou des versements.
 - Calendrier mois, semaine et jour qui regroupe les dépenses, revenus, échéances et budgets.
 
+**Contrôler**
+- Limites de dépense par jour, semaine, mois ou entre deux dates, sur une catégorie, un membre, un moyen de paiement ou tout l'espace.
+- Alerte avant d'enregistrer une dépense qui dépasse un budget ou une limite.
+- Validation par le propriétaire : au-delà d'une limite, la dépense d'un autre membre attend son accord (Valider / Refuser), et chacun est prévenu.
+- Drapeau rouge sur les dépenses qui dépassent, et drapeaux manuels : « À vérifier », « Rembourser », « Justificatif manquant » ou le vôtre. Filtres et export Excel.
+
 **Comprendre**
 - Rapports par jours, mois ou années, avec le solde et le taux d'épargne.
 - Tableau croisé au choix (catégorie, membre, moyen de paiement, programme, objectif, mois).
@@ -65,7 +76,7 @@
 - Export Excel (.xlsx) : la grille ou un classeur complet de 6 feuilles.
 
 **Partager**
-- Espaces partagés avec des rôles : propriétaire, éditeur, lecteur. L'espace Perso n'est jamais partagé.
+- Espaces partagés avec des rôles : propriétaire, éditeur, lecteur, et une photo de profil. L'espace Perso n'est jamais partagé.
 - Invitation par l'e-mail du compte Baysiva, par lien ou par code QR.
 - Synchronisation en temps réel entre les membres, et pastille verte sur les membres connectés en ce moment.
 - Qui a payé quoi, et la part de chacun.
@@ -83,7 +94,7 @@
 ## Installation
 
 1. Ouvrez la [page des versions](https://github.com/baysiva/nkap-releases/releases) depuis votre téléphone Android.
-2. Téléchargez le fichier `nkap-1.0.0-beta.1.apk`.
+2. Téléchargez le fichier `nkap-1.0.0-beta.2.apk`.
 3. Ouvrez-le. Si Android le demande, autorisez votre navigateur à installer des applications (*Paramètres › Applications › Accès spécial › Installer des applications inconnues*).
 4. Touchez **Installer**, puis ouvrez Nkap.
 
@@ -103,7 +114,7 @@ L'empreinte SHA-256 de chaque APK est publiée dans le fichier `SHA256SUMS` de l
 
 ```sh
 sha256sum -c SHA256SUMS
-apksigner verify --print-certs nkap-1.0.0-beta.1.apk
+apksigner verify --print-certs nkap-1.0.0-beta.2.apk
 ```
 
 ## Vos données
@@ -120,12 +131,6 @@ Nkap est en **bêta** : toutes les fonctionnalités ci-dessus sont disponibles, 
 - **iPhone** : la version iOS n'est pas encore publiée.
 - **Notifications des autres membres** : elles arrivent par le service de fond du téléphone, environ toutes les 15 minutes. Les rappels et les échéances, eux, arrivent à l'heure exacte.
 - Certains téléphones (Tecno, Infinix, Xiaomi…) mettent les apps en veille de façon stricte : autorisez Nkap à fonctionner en arrière-plan depuis *Espaces › Notifications*.
-
-Prochaine version (1.0.0-beta.2) :
-- limites de dépense sur une période précise ;
-- drapeau sur les dépenses qui dépassent ;
-- alerte avant d'enregistrer, et validation par le propriétaire ;
-- drapeaux manuels (« À vérifier », « Rembourser »…).
 
 Voir [CHANGELOG.md](CHANGELOG.md).
 
@@ -145,10 +150,11 @@ Ouvrez une [issue](https://github.com/baysiva/nkap-releases/issues) en indiquant
 - **Plan** with budgets on real dates (with repetition), programmes with planned lines, savings goals and a month / week / day calendar.
 - **Understand** with reports by days, months or years, a free cross-table, a budget and goal evaluation, and Excel export.
 - **Share** spaces with owner, editor and viewer roles. Invite people by Baysiva account email, link or QR code. Changes sync in real time, and a green dot shows who is online now.
+- **Stay in control** with spending limits per day, week, month or date range, an alert before saving an expense that goes over, optional owner approval, a red flag on overruns and manual flags (to check, to refund, missing receipt, or your own).
 - **Stay informed** with notifications for due dates, budgets, member activity and the monthly summary, with details hidden or shown on the lock screen.
 - Works **offline**, supports one currency per space, and comes in French and English, in light and dark themes.
 
-**Install**: download `nkap-1.0.0-beta.1.apk` from the [releases page](https://github.com/baysiva/nkap-releases/releases) on your Android phone (Android 8.0 or later). Open it and allow installs from your browser if asked.
+**Install**: download `nkap-1.0.0-beta.2.apk` from the [releases page](https://github.com/baysiva/nkap-releases/releases) on your Android phone (Android 8.0 or later). Open it and allow installs from your browser if asked.
 
 **Privacy**: without an account, nothing leaves the phone. With a Baysiva account, your spaces are synced to Baysiva's servers for backup and sharing, and only members of a space can see its content.
 

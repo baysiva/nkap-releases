@@ -2,6 +2,22 @@
 
 Toutes les versions publiées de Nkap pour Android. Les numéros suivent le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [1.0.0-beta.2] · 29 décembre 2026
+
+### Contrôle des dépenses
+- **Limites de dépense** : un plafond par jour, par semaine, par mois ou entre deux dates, sur une ou plusieurs catégories, certains membres, certains moyens de paiement ou tout l'espace. Nouveau type « Limite » dans le bouton **+** et dans Plans.
+- **Alerte avant d'enregistrer** : Nkap indique quel budget ou quelle limite la dépense fait dépasser, et de combien.
+- **Validation par le propriétaire** (option d'une limite) : au-delà du plafond, la dépense d'un éditeur reste « À valider ». Le propriétaire la valide ou la refuse depuis l'accueil, et l'auteur est prévenu.
+- **Drapeau rouge** sur les dépenses qui dépassent, dans l'accueil, dans Suivi et dans l'export Excel.
+- **Drapeaux manuels** : « À vérifier », « Rembourser », « Justificatif manquant » ou un drapeau libre, posés à la saisie ou ensuite.
+- Filtres **Dépassements**, **Drapeaux** et **À valider** dans Suivi ; colonnes Dépassement, Validation et Drapeaux dans Excel.
+
+### Espaces
+- **Photo de profil d'un espace**, choisie et retirée par le propriétaire, visible par tous les membres.
+
+### Interface
+- Motifs de fond avec billets et pièces.
+
 ## [1.0.0-beta.1] · 29 décembre 2026
 
 Première version publique.
@@ -41,3 +57,4 @@ Première version publique.
 - Les notifications sur l'activité des autres membres arrivent environ toutes les 15 minutes.
 
 [1.0.0-beta.1]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.1
+[1.0.0-beta.2]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.2
