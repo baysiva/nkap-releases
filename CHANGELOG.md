@@ -2,6 +2,13 @@
 
 Toutes les versions publiées de Nkap pour Android. Les numéros suivent le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [1.0.0-beta.3] · 31 décembre 2026
+
+### Sécurité
+- La session du compte Baysiva n'est plus incluse dans les sauvegardes Android (Google Drive, transfert vers un nouveau téléphone). Restaurer une sauvegarde sur un autre appareil demande désormais de se reconnecter.
+- La copie locale des espaces synchronisés est aussi exclue de la sauvegarde : elle est déjà sur les serveurs de Baysiva. Les réglages et les données du mode sans compte restent sauvegardés.
+- La mise à jour se fait sans déconnexion. **Mise à jour recommandée** pour toutes les personnes connectées avec un compte.
+
 ## [1.0.0-beta.2] · 29 décembre 2026
 
 ### Contrôle des dépenses
@@ -58,3 +65,4 @@ Première version publique.
 
 [1.0.0-beta.1]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.1
 [1.0.0-beta.2]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.2
+[1.0.0-beta.3]: https://github.com/baysiva/nkap-releases/releases/tag/v1.0.0-beta.3

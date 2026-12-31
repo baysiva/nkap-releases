@@ -94,7 +94,7 @@
 ## Installation
 
 1. Ouvrez la [page des versions](https://github.com/baysiva/nkap-releases/releases) depuis votre téléphone Android.
-2. Téléchargez le fichier `nkap-1.0.0-beta.2.apk`.
+2. Téléchargez le fichier `nkap-1.0.0-beta.3.apk`.
 3. Ouvrez-le. Si Android le demande, autorisez votre navigateur à installer des applications (*Paramètres › Applications › Accès spécial › Installer des applications inconnues*).
 4. Touchez **Installer**, puis ouvrez Nkap.
 
@@ -114,7 +114,7 @@ L'empreinte SHA-256 de chaque APK est publiée dans le fichier `SHA256SUMS` de l
 
 ```sh
 sha256sum -c SHA256SUMS
-apksigner verify --print-certs nkap-1.0.0-beta.2.apk
+apksigner verify --print-certs nkap-1.0.0-beta.3.apk
 ```
 
 ## Vos données
@@ -133,6 +133,10 @@ Nkap est en **bêta** : toutes les fonctionnalités ci-dessus sont disponibles, 
 - Certains téléphones (Tecno, Infinix, Xiaomi…) mettent les apps en veille de façon stricte : autorisez Nkap à fonctionner en arrière-plan depuis *Espaces › Notifications*.
 
 Voir [CHANGELOG.md](CHANGELOG.md).
+
+## Sécurité
+
+Une faille de sécurité se signale en privé, jamais dans une issue publique : voir [SECURITY.md](SECURITY.md).
 
 ## Signaler un problème
 
@@ -154,7 +158,7 @@ Ouvrez une [issue](https://github.com/baysiva/nkap-releases/issues) en indiquant
 - **Stay informed** with notifications for due dates, budgets, member activity and the monthly summary, with details hidden or shown on the lock screen.
 - Works **offline**, supports one currency per space, and comes in French and English, in light and dark themes.
 
-**Install**: download `nkap-1.0.0-beta.2.apk` from the [releases page](https://github.com/baysiva/nkap-releases/releases) on your Android phone (Android 8.0 or later). Open it and allow installs from your browser if asked.
+**Install**: download `nkap-1.0.0-beta.3.apk` from the [releases page](https://github.com/baysiva/nkap-releases/releases) on your Android phone (Android 8.0 or later). Open it and allow installs from your browser if asked.
 
 **Privacy**: without an account, nothing leaves the phone. With a Baysiva account, your spaces are synced to Baysiva's servers for backup and sharing, and only members of a space can see its content.
 
